@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informatic Store - Premium</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Informatic Store</h1>
+    </header>
+
+    <section class="admin-panel">
+        <h3>Sezione Pulsanti!</h3>
+        <div class="button-container">
+            <button onclick="cambiaTitolo()">Cambia Titolo</button>
+            <button onclick="cambiaBackground()">Cambia Sfondo</button>
+            <button onclick="cambiaIndirizzo()">Cambia Footer</button>
+            <button onclick="aggiungiClasseAmazon()">Stile ai Link</button>
+            <button onclick="toggleImmagini()">Nascondi Immagini</button>
+            <button onclick="cambiaColorePrezzi()">Colore Prezzi</button>
+        </div>
+    </section>
+
+    <main class="grid-container">
+        <div class="product-card">
+            <img src="iphone17promax.jpg" alt="iPhone 17 Pro Max" class="item-img">
+            <div class="info">
+                <h2>Iphone 17 Pro Max</h2>
+                <p>Nuovo iPhone 17 Pro Max. Una nuova concezione di potenza.</p>
+                <p class="prezzo">da 1489,00 €</p>
+                <a href="#" class="amazon-btn">Scopri di più</a>
+                <textarea placeholder="Lascia un commento sul prodotto"></textarea>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="tvlg.jpg" alt="TV LG OLED" class="item-img">
+            <div class="info">
+                <h2>TV LG Oled 55 pollici</h2>
+                <p>Acquista il tuo TV LG ora e approfitta delle offerte.</p>
+                <p class="prezzo">da 899,90 €</p>
+                <a href="#" class="amazon-btn">Scopri di più</a>
+                <textarea placeholder="Lascia un commento sul prodotto"></textarea>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="airpods.jpg" alt="AirPods" class="item-img">
+            <div class="info">
+                <h2>Air Pods</h2>
+                <p>Audio cristallino e isolamento acustico passivo.</p>
+                <p class="prezzo">249,99 €</p>
+                <a href="#" class="amazon-btn">Scopri di più</a>
+                <textarea placeholder="Lascia un commento sul prodotto"></textarea>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p id="footer-text">Tech Store - Via Roma 123, Milano</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
